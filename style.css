@@ -1,0 +1,129 @@
+.text {
+    background-color: rgb(0, 11, 48);
+    width: 890px;
+    height: 490px;
+    padding: top;
+    border-radius: 10px;
+
+}
+
+.none {
+    background-color: red;
+    color: white;
+    border-radius: 20px;
+    height: 25px;
+    width: 150px;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.block {
+    background-color: red;
+    color: white;
+    border-radius: 20px;
+    height: 25px;
+    width: 150px;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.inline {
+    background-color: red;
+    color: white;
+    border-radius: 20px;
+    height: 25px;
+    width: 150px;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+
+
+
+
+.flex {
+    background-color: red;
+    color: white;
+    border-radius: 20px;
+    height: 25px;
+    width: 150px;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.box {
+    border: 15px solid orange;
+
+}
+
+.inline1 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.klip {
+    width: 250px;
+    height: 150px;
+    border: 5px solid orange;
+}
+
+.box2 {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.vb {
+    background-color: black;
+    width: 150px;
+    height: 60px;
+    border-radius: 20px;
+    color: white;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    font-family: "Montserrat", sans-serif;
+}
+
+.oil {
+    border: 30px solid red;
+    border-radius: 20px;
+    width: 240px;
+    align-items: center;
+    display: flex;
+    justify-content: space-around;
+    background-color: yellow;
+}
+
+.mr {
+    border: 30px solid red;
+    border-radius: 20px;
+    width: 240px;
+    align-items: center;
+    display: flex;
+
+    background-color: yellow;
+    justify-content: space-around;
+
+
+}
+
+.box5 {
+    display: flex;
+    justify-content: space-around;
+}
